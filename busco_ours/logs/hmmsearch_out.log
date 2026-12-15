@@ -1,0 +1,493 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/busco_downloads/lineages/mollusca_odb10/hmms/5174at6447.hmm
+# target sequence database:        /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/busco_ours/run_mollusca_odb10/metaeuk_output/rerun_results/trinity_out_dir.Trinity.fasta.modified.fas
+# per-dom hits tabular output:     /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/busco_ours/run_mollusca_odb10/hmmer_output/rerun_results/5174at6447.out
+# number of worker threads:        1
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       5174at6447  [M=247]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                          Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                          -----------
+   1.9e-114  379.9  25.5   5.8e-114  378.3  25.5    1.6  1  5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+      
+    6.7e-14   50.6  20.1    6.7e-14   50.6  20.1    1.7  2  5174at6447_4|TRINITY_DN41442_c0_g1_i1:4-540|+      
+    1.1e-12   46.7  14.8    1.1e-12   46.7  14.8    2.2  2  2854at6447_2|TRINITY_DN17042_c0_g1_i4:812-1624|-   
+    1.1e-12   46.7  14.8    1.1e-12   46.7  14.8    2.2  2  2854at6447_2|TRINITY_DN17042_c0_g1_i7:617-1429|-   
+    1.6e-12   46.0  20.6    1.1e-11   43.3  20.6    1.9  1  5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|-   
+    1.6e-12   46.0  20.6    1.1e-11   43.3  20.6    1.9  1  5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|-   
+    2.1e-12   45.7  15.4    3.3e-12   45.0  15.4    1.3  1  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|-   
+    2.1e-12   45.7  15.4    3.3e-12   45.0  15.4    1.3  1  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|-   
+    9.5e-09   33.7  30.7    2.7e-08   32.2  24.5    2.2  2  4148at6447_1|TRINITY_DN69499_c0_g1_i1:1344-2063|+  
+    1.1e-07   30.2  27.0    7.7e-06   24.2  27.1    2.3  2  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|-      
+    1.8e-07   29.5  27.0    1.9e-06   26.1  27.0    2.0  1  2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|-     
+    2.4e-07   29.1  24.1    1.8e-06   26.2  23.1    2.4  1  5174at6447_4|TRINITY_DN16083_c0_g1_i1:2116-2775|-  
+    2.4e-07   29.1  24.1    1.8e-06   26.2  23.1    2.4  1  5174at6447_4|TRINITY_DN16083_c0_g1_i5:1637-2296|-  
+    2.4e-07   29.1  24.1    1.8e-06   26.2  23.1    2.4  1  5174at6447_4|TRINITY_DN16083_c0_g1_i7:1431-2090|-  
+    3.7e-07   28.5  26.9      4e-06   25.1  26.9    2.0  1  2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|-     
+    7.8e-07   27.4  25.6    1.6e-05   23.1  25.6    2.1  1  2854at6447_3|TRINITY_DN5303_c0_g1_i2:347-949|-     
+    7.7e-05   20.9  25.9     0.0017   16.5  20.6    2.9  2  5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|-     
+
+
+Domain annotation for each sequence (and alignments):
+>> 5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  378.3  25.5  1.3e-116  5.8e-114      62     247 .]      16     219 ..       6     219 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 378.3 bits;  conditional E-value: 1.3e-116
+                                     5174at6447  62 dferykrlrfqrevdldpnrtfcpevgcetvchvcs............vdcpecglqfcsvcka 113
+                                                     ferykrl++q+e+dldpnrtfcpe gcet+chvcs            v+cp+cglqfcs+ck+
+  5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+  16 MFERYKRLKYQKEIDLDPNRTFCPENGCETICHVCStstgetstrptpVECPSCGLQFCSICKS 79 
+                                                    39*********************************866666667777789************** PP
+
+                                     5174at6447 114 kwh...scdevla...ledvgipysnsedakikrcpvchvpierndgcaqmmckrckhvfcwyc 171
+                                                    kwh   +cdev++    ed+gipy+n+eda ikrcpvchvpierndgcaqmmckrckhvfcwyc
+  5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+  80 KWHgaqTCDEVMLhgkHEDFGIPYTNTEDASIKRCPVCHVPIERNDGCAQMMCKRCKHVFCWYC 143
+                                                    **97778*****733369********************************************** PP
+
+                                     5174at6447 172 lasldddfllrhydkgpcknklghsrasviwhrtqvvgifagfgvlllvaspflllaapcilcc 235
+                                                    l+sldddfllrhydkgpcknklgh+rasviwhrtqvvgifagfgvlllvaspflllaapcilcc
+  5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+ 144 LTSLDDDFLLRHYDKGPCKNKLGHTRASVIWHRTQVVGIFAGFGVLLLVASPFLLLAAPCILCC 207
+                                                    **************************************************************** PP
+
+                                     5174at6447 236 kcklckcceeee 247
+                                                    kck+ckcceee+
+  5174at6447_1|TRINITY_DN26276_c0_g1_i2:2-670|+ 208 KCKVCKCCEEED 219
+                                                    **********97 PP
+
+>> 5174at6447_4|TRINITY_DN41442_c0_g1_i1:4-540|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   -0.7   0.3      0.71   3.1e+02     103     118 ..       1      13 [.       1      42 [. 0.63
+   2 !   50.6  20.1   1.5e-16   6.7e-14      64     173 ..      53     173 ..      34     178 .. 0.80
+
+  Alignments for each domain:
+  == domain 1  score: -0.7 bits;  conditional E-value: 0.71
+                                     5174at6447 103 cglqfcsvckakwhsc 118
+                                                    cg qfc  c   w s 
+  5174at6447_4|TRINITY_DN41442_c0_g1_i1:4-540|+   1 CGHQFCKEC---WDSF 13 
+                                                    666665555...3333 PP
+
+  == domain 2  score: 50.6 bits;  conditional E-value: 1.5e-16
+                                     5174at6447  64 erykrlrfqrevdldpnrtfcpevgcetvch.....vcsvdcpecglqfcsvckakwhscdevl 122
+                                                    +ry+   f  +++  p+  fcp   c +++        +v+c +c   fc  c  ++h+  +  
+  5174at6447_4|TRINITY_DN41442_c0_g1_i1:4-540|+  53 DRYSTRSFTDHIEGHPQLRFCPGPNCSVIVRakenkAKKVECGQCKTIFCFKCGIDYHCPTDCG 116
+                                                    79*************************998622222568*******************877766 PP
+
+                                     5174at6447 123 aledv.gipysnse.....dakikrcpvchvpierndgcaqmmckrckhvfcwycla 173
+                                                    ++++      ++se      a+ k cp chv ie+n gc ++ c +ckh fcw cl 
+  5174at6447_4|TRINITY_DN41442_c0_g1_i1:4-540|+ 117 TIKKWlTKCADDSEtanyiSANTKDCPKCHVCIEKNGGCNHVQCTKCKHDFCWMCLG 173
+                                                    55543133333333111116789********************************96 PP
+
+>> 2854at6447_2|TRINITY_DN17042_c0_g1_i4:812-1624|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    2.3   3.7     0.086        38     138     172 ..      78     109 ..      66     158 .. 0.75
+   2 !   46.7  14.8   2.4e-15   1.1e-12      82     172 ..     171     271 .]     156     271 .] 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 2.3 bits;  conditional E-value: 0.086
+                                        5174at6447 138 kikrcpvchvpierndgcaqmmckrckhvfcwycl 172
+                                                       + + c vc+ pie  +         c h +c  c+
+  2854at6447_2|TRINITY_DN17042_c0_g1_i4:812-1624|-  78 QTRDCMVCFCPIEEGEVY---RLEACGHPYCKDCV 109
+                                                       567899999999854422...23444555555444 PP
+
+  == domain 2  score: 46.7 bits;  conditional E-value: 2.4e-15
+                                        5174at6447  82 tfcpevgcetvchvcs....vdcpecglqfcsvckakwh...scd..evlaledvgipys. 132
+                                                        +cp + c  +  v+       cpec +++c+ c++++h   +c   e + ++d g+    
+  2854at6447_2|TRINITY_DN17042_c0_g1_i4:812-1624|- 171 KYCPTADCPLIYRVTEkeklFSCPECEVRICTACQNQFHdglTCKmvESMKKDDGGLKLWm 231
+                                                       69*********99987222257*****************666687336689999**98650 PP
+
+                                        5174at6447 133 nsedakikrcpvchvpierndgcaqmmckrckhvfcwycl 172
+                                                       +++  + k cp c  pie+ dgc +m c+ c+  +cw cl
+  2854at6447_2|TRINITY_DN17042_c0_g1_i4:812-1624|- 232 KQNAGRAKYCPKCSTPIEKIDGCNHMTCRGCNADICWVCL 271
+                                                       5556689********************************8 PP
+
+>> 2854at6447_2|TRINITY_DN17042_c0_g1_i7:617-1429|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    2.3   3.7     0.086        38     138     172 ..      78     109 ..      66     158 .. 0.75
+   2 !   46.7  14.8   2.4e-15   1.1e-12      82     172 ..     171     271 .]     156     271 .] 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 2.3 bits;  conditional E-value: 0.086
+                                        5174at6447 138 kikrcpvchvpierndgcaqmmckrckhvfcwycl 172
+                                                       + + c vc+ pie  +         c h +c  c+
+  2854at6447_2|TRINITY_DN17042_c0_g1_i7:617-1429|-  78 QTRDCMVCFCPIEEGEVY---RLEACGHPYCKDCV 109
+                                                       567899999999854422...23444555555444 PP
+
+  == domain 2  score: 46.7 bits;  conditional E-value: 2.4e-15
+                                        5174at6447  82 tfcpevgcetvchvcs....vdcpecglqfcsvckakwh...scd..evlaledvgipys. 132
+                                                        +cp + c  +  v+       cpec +++c+ c++++h   +c   e + ++d g+    
+  2854at6447_2|TRINITY_DN17042_c0_g1_i7:617-1429|- 171 KYCPTADCPLIYRVTEkeklFSCPECEVRICTACQNQFHdglTCKmvESMKKDDGGLKLWm 231
+                                                       69*********99987222257*****************666687336689999**98650 PP
+
+                                        5174at6447 133 nsedakikrcpvchvpierndgcaqmmckrckhvfcwycl 172
+                                                       +++  + k cp c  pie+ dgc +m c+ c+  +cw cl
+  2854at6447_2|TRINITY_DN17042_c0_g1_i7:617-1429|- 232 KQNAGRAKYCPKCSTPIEKIDGCNHMTCRGCNADICWVCL 271
+                                                       5556689********************************8 PP
+
+>> 5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.3  20.6   2.5e-14   1.1e-11      14     172 ..       1     190 []       1     190 [] 0.72
+
+  Alignments for each domain:
+  == domain 1  score: 43.3 bits;  conditional E-value: 2.5e-14
+                                        5174at6447  14 cklclsecs.lemyelkdckclycek.vkqylsveitcpd....ackkqgeklvdferykr 68 
+                                                       c +c++e+   emy l+ c   +c++ +   l+ +i   d    +c++  ++l +++   +
+  5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|-   1 CAICFMEIEdGEMYRLESCGHPFCKTcIVPQLESAIGNSDfplsCCREGCDELWSWQDITK 61 
+                                                       8899999863699*****9999998533344555565443222245555689999999999 PP
+
+                                        5174at6447  69 lrfqrevdldp..nrt.............fcpevgcetvchvcsv....dcpecglqfcsv 110
+                                                       l  q  + ++   nr+             +c    c +v  v+++     c ecg+++c+ 
+  5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|-  62 LSLQSGMTINNlvNRAtssyiarnskkykYCTSPECPSVYRVTNManefSCDECGVRICTA 122
+                                                       99998776653224422222222222333899999*99999986533337*********** PP
+
+                                        5174at6447 111 ckakwh...scdevlal..edvgipysnsed.akikrcpvchvpierndgcaqmmckrckh 165
+                                                       c+ ++h   scd +  l  +  gi    ++d  + k cp c +pie+  gc +m c +c+ 
+  5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|- 123 CHIQYHdgiSCDTMKELkeDTSGIAIWLRKDpHNRKLCPGCGLPIEKSYGCDHMECTKCRR 183
+                                                       *****97778**9865411447999776666156789************************ PP
+
+                                        5174at6447 166 vfcwycl 172
+                                                        fcw cl
+  5174at6447_3|TRINITY_DN4954_c0_g2_i1:1131-1700|- 184 HFCWVCL 190
+                                                       ******8 PP
+
+>> 5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.3  20.6   2.5e-14   1.1e-11      14     172 ..       1     190 []       1     190 [] 0.72
+
+  Alignments for each domain:
+  == domain 1  score: 43.3 bits;  conditional E-value: 2.5e-14
+                                        5174at6447  14 cklclsecs.lemyelkdckclycek.vkqylsveitcpd....ackkqgeklvdferykr 68 
+                                                       c +c++e+   emy l+ c   +c++ +   l+ +i   d    +c++  ++l +++   +
+  5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|-   1 CAICFMEIEdGEMYRLESCGHPFCKTcIVPQLESAIGNSDfplsCCREGCDELWSWQDITK 61 
+                                                       8899999863699*****9999998533344555565443222245555689999999999 PP
+
+                                        5174at6447  69 lrfqrevdldp..nrt.............fcpevgcetvchvcsv....dcpecglqfcsv 110
+                                                       l  q  + ++   nr+             +c    c +v  v+++     c ecg+++c+ 
+  5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|-  62 LSLQSGMTINNlvNRAtssyiarnskkykYCTSPECPSVYRVTNManefSCDECGVRICTA 122
+                                                       99998776653224422222222222333899999*99999986533337*********** PP
+
+                                        5174at6447 111 ckakwh...scdevlal..edvgipysnsed.akikrcpvchvpierndgcaqmmckrckh 165
+                                                       c+ ++h   scd +  l  +  gi    ++d  + k cp c +pie+  gc +m c +c+ 
+  5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|- 123 CHIQYHdgiSCDTMKELkeDTSGIAIWLRKDpHNRKLCPGCGLPIEKSYGCDHMECTKCRR 183
+                                                       *****97778**9865411447999776666156789************************ PP
+
+                                        5174at6447 166 vfcwycl 172
+                                                        fcw cl
+  5174at6447_3|TRINITY_DN4954_c0_g2_i2:1985-2554|- 184 HFCWVCL 190
+                                                       ******8 PP
+
+>> 5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.0  15.4   7.6e-15   3.3e-12      14     229 ..       1     255 [.       1     256 [] 0.68
+
+  Alignments for each domain:
+  == domain 1  score: 45.0 bits;  conditional E-value: 7.6e-15
+                                        5174at6447  14 cklclsecsl.emyelkdckclycek.vkqylsveit.......cpdackkqgeklvd... 62 
+                                                       c lcl   +  e+ +++ c+   c + ++ yl++eit       cp++++k   + ++   
+  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|-   1 CPLCLNTHPSeEFPDIMTCHHRSCITcLQTYLQIEITesrinisCPECTEKYHPNDIQmil 61 
+                                                       7788876554156688888877775426778887654444334499888775433222111 PP
+
+                                        5174at6447  63 .....ferykrlrfqrevdldpnrtfcpevgce..tv...chvc...svdcpecglqfcsv 110
+                                                             ++y+ +  +r +  dp+  +cp   c   ++   c  c     + p c  +fc  
+  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|-  62 qndilVKKYEDFMVRRVLVTDPDARWCPAPDCGyaVIakeCAGCpriRCERPGCETDFCYH 122
+                                                       112225799999999************9877742144222333331144558999****** PP
+
+                                        5174at6447 111 ckakwh...scdevlale......dvgipysnsedak...ikrcpvchvpi.erndg.caq 157
+                                                       ck+ wh   +cd   a           + ys  +d++   ik cp c   i + ndg c +
+  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|- 123 CKQYWHpnkTCDAARAERassnlrSPSVSYSHDNDSQkddIKPCPRCGAFImKMNDGsCNH 183
+                                                       *****977789987654311111134678988887654459******88762569987999 PP
+
+                                        5174at6447 158 mmckrckhvfcwyclasldddfllrhydkgpcknklghsrasviwhrtqvvgifagfgvll 218
+                                                       m c  c   fcw c++ + d   l         +k    +  ++w+   +vg   g+ ++ 
+  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|- 184 MACPVCGAEFCWLCMKEISDLHYLSPSGCTFWGKKPWSRKKKILWQLGTLVGAPVGITLIA 244
+                                                       *****************9987777665555555555555568999***********99999 PP
+
+                                        5174at6447 219 lvaspflllaa 229
+                                                        +a p +++  
+  5174at6447_2|TRINITY_DN8216_c0_g2_i1:1756-2523|- 245 GIAVPAMIIGI 255
+                                                       99999988765 PP
+
+>> 5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.0  15.4   7.6e-15   3.3e-12      14     229 ..       1     255 [.       1     256 [] 0.68
+
+  Alignments for each domain:
+  == domain 1  score: 45.0 bits;  conditional E-value: 7.6e-15
+                                        5174at6447  14 cklclsecsl.emyelkdckclycek.vkqylsveit.......cpdackkqgeklvd... 62 
+                                                       c lcl   +  e+ +++ c+   c + ++ yl++eit       cp++++k   + ++   
+  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|-   1 CPLCLNTHPSeEFPDIMTCHHRSCITcLQTYLQIEITesrinisCPECTEKYHPNDIQmil 61 
+                                                       7788876554156688888877775426778887654444334499888775433222111 PP
+
+                                        5174at6447  63 .....ferykrlrfqrevdldpnrtfcpevgce..tv...chvc...svdcpecglqfcsv 110
+                                                             ++y+ +  +r +  dp+  +cp   c   ++   c  c     + p c  +fc  
+  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|-  62 qndilVKKYEDFMVRRVLVTDPDARWCPAPDCGyaVIakeCAGCpriRCERPGCETDFCYH 122
+                                                       112225799999999************9877742144222333331144558999****** PP
+
+                                        5174at6447 111 ckakwh...scdevlale......dvgipysnsedak...ikrcpvchvpi.erndg.caq 157
+                                                       ck+ wh   +cd   a           + ys  +d++   ik cp c   i + ndg c +
+  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|- 123 CKQYWHpnkTCDAARAERassnlrSPSVSYSHDNDSQkddIKPCPRCGAFImKMNDGsCNH 183
+                                                       *****977789987654311111134678988887654459******88762569987999 PP
+
+                                        5174at6447 158 mmckrckhvfcwyclasldddfllrhydkgpcknklghsrasviwhrtqvvgifagfgvll 218
+                                                       m c  c   fcw c++ + d   l         +k    +  ++w+   +vg   g+ ++ 
+  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|- 184 MACPVCGAEFCWLCMKEISDLHYLSPSGCTFWGKKPWSRKKKILWQLGTLVGAPVGITLIA 244
+                                                       *****************9987777665555555555555568999***********99999 PP
+
+                                        5174at6447 219 lvaspflllaa 229
+                                                        +a p +++  
+  5174at6447_2|TRINITY_DN8216_c0_g2_i2:1756-2523|- 245 GIAVPAMIIGI 255
+                                                       99999988765 PP
+
+>> 4148at6447_1|TRINITY_DN69499_c0_g1_i1:1344-2063|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    2.9   3.6     0.053        23     137     164 ..      31      63 ..       5     105 .. 0.70
+   2 !   32.2  24.5   6.2e-11   2.7e-08      81     179 ..     124     232 ..      47     240 .] 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 2.9 bits;  conditional E-value: 0.053
+                                         5174at6447 137 akikrcpvchvpie.....rndgcaqmmckrck 164
+                                                        ++ + c vc+ pie     r + c +  ck c 
+  4148at6447_1|TRINITY_DN69499_c0_g1_i1:1344-2063|+  31 TQTRDCVVCFCPIEegeiyRLEVCGHPYCKDCV 63 
+                                                        445668888888872222244555555566554 PP
+
+  == domain 2  score: 32.2 bits;  conditional E-value: 6.2e-11
+                                         5174at6447  81 rtfcpevgcetvchv....csvdcpecglqfcsvckakwh...scd..evlaledvgipy 131
+                                                          +cp   c  +  v    c   c ec +++c+ c++++h   +c   e + ++d g+  
+  4148at6447_1|TRINITY_DN69499_c0_g1_i1:1344-2063|+ 124 YKYCPTPDCPLIYRVtdkeCLFCCTECEIRICTACHNQFHdglTCAmvESMKKDDGGLNL 183
+                                                        569999999999988333344557899*************6666763366899999*986 PP
+
+                                         5174at6447 132 s.nsedakikrcpvchvpierndgcaqmmckrckhvfcwyclasldddf 179
+                                                           ++  + k cp c  pie+ dgc  ++c  c+  +cw c a +d+d 
+  4148at6447_1|TRINITY_DN69499_c0_g1_i1:1344-2063|+ 184 WmMQNIGRAKYCPSCSTPIEKIDGCNYLVCAGCNSHICWACSAYFDSDT 232
+                                                        515666799***********************************99986 PP
+
+>> 2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    3.1   3.6     0.047        21     124     165 ..      86     134 ..      72     148 .. 0.61
+   2 !   24.2  27.1   1.8e-08   7.7e-06      14     174 ..     106     298 ..      99     303 .. 0.62
+
+  Alignments for each domain:
+  == domain 1  score: 3.1 bits;  conditional E-value: 0.047
+                                     5174at6447 124 ledvgipysns..edakikrcpvchvpie.....rndgcaqmmckrckh 165
+                                                    +e++g+ ++ +  + +  + c vc+  ie     r + c +  ck c +
+  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|-  86 IEEIGLKMKGTvlQSSITRECVVCFCEIEddkiyRLEACGHSYCKECVQ 134
+                                                    5777777765421444556699999988822222345566666665544 PP
+
+  == domain 2  score: 24.2 bits;  conditional E-value: 1.8e-08
+                                     5174at6447  14 cklclsecsl.emyelkdckclycekvkqy.lsveitc.pdackkq.g.ek..lvdferykrlr 70 
+                                                    c +c+ e+   ++y l+ c   yc++  q+  + ++t  p +c  +   ek  l d  +    +
+  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|- 106 CVVCFCEIEDdKIYRLEACGHSYCKECVQFqFQADLTSlPVCCSSEdCeEKwvLTDITKIAD-K 168
+                                                    77788877651578999999999987766624666664133333221212211444444332.1 PP
+
+                                     5174at6447  71 fqrevdl..........dpnr...tfcpevgcetvchvcs....vdcpecglqfcsvckakwh. 116
+                                                     + +vdl            n+    +c    c  +  v        cp+c +++c+ c++++h 
+  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|- 169 TNTQVDLlvekatssfvAKNQiayKYCTTPDCPIIYRVSEkenlFTCPQCEIRICTGCHKQYHd 232
+                                                    2223332111111111122322225788889999988876222257*****************7 PP
+
+                                     5174at6447 117 ..scdevla.....ledvgip.ysnsedakikrcpvchvpierndgcaqmmckrckhvfcwycl 172
+                                                      sc++  +     ++d  +  + ++    ik+cp c   ie+ dgc ++ ck c   +cw cl
+  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|- 233 glSCEQAKLagtkqADDKSLElFLQECKLDIKKCPKCSTLIEKIDGCNRVTCKACTTNICWVCL 296
+                                                    777988654111114566665244445678*********************************9 PP
+
+                                     5174at6447 173 as 174
+                                                    + 
+  2854at6447|TRINITY_DN5303_c0_g1_i6:254-1171|- 297 NH 298
+                                                    75 PP
+
+>> 2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.1  27.0   4.4e-09   1.9e-06      15     174 ..       2     192 ..       1     197 [. 0.59
+
+  Alignments for each domain:
+  == domain 1  score: 26.1 bits;  conditional E-value: 4.4e-09
+                                      5174at6447  15 klclsecs.lemyelkdckclycekvkqy.lsveitc.pdackkq.g.ek..lvdferykrlr 70 
+                                                      +c+ e+   ++y l+ c   yc++  q+  + ++t  p +c  +   ek  l d  +    +
+  2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|-   2 VVCFCEIEdGNLYRLEACGHSYCKECVQFqFQADLTSlPVCCSSEdCeEKwvLTDITKIAD-K 63 
+                                                     5566665414677777787777776655523555554133333221212211334443322.1 PP
+
+                                      5174at6447  71 fqrevdl..........dpnr...tfcpevgcetvchvcs....vdcpecglqfcsvckakwh 116
+                                                      + +vdl            n+    +c    c  +  v        cp+c +++c+ c++++h
+  2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|-  64 TNTQVDLlvekatssfvAKNQiayKYCTTPDCPIIYRVSEkenlFTCPQCEIRICTGCHKQYH 126
+                                                     1222222111111111122322125788888988888876222257***************** PP
+
+                                      5174at6447 117 ...scdevl....aledvgip.ysnsedakikrcpvchvpierndgcaqmmckrckhvfcwyc 171
+                                                        sc++      a++d  +  + ++    ik+cp c   ie+ dgc ++ ck c   +cw c
+  2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|- 127 dglSCEQAKlaakAADDKSLElFLQECKLDIKKCPKCSTLIEKIDGCNRVTCKACTTNICWVC 189
+                                                     777799865111134666676244555678********************************* PP
+
+                                      5174at6447 172 las 174
+                                                     l  
+  2854at6447_3|TRINITY_DN5303_c0_g1_i1:306-905|- 190 LDH 192
+                                                     975 PP
+
+>> 5174at6447_4|TRINITY_DN16083_c0_g1_i1:2116-2775|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.2  23.1   4.2e-09   1.8e-06      62     171 ..      90     220 .]      27     220 .] 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 26.2 bits;  conditional E-value: 4.2e-09
+                                         5174at6447  62 dferykrlrfqrevdldpnrtfcpevgcetvchv...c.svdcpecglqfcsvckakwhs 117
+                                                        ++erykr+  + e  l+ n ++cp  gc +   +   c +v c +c ++fc  c + +h 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i1:2116-2775|-  90 QYERYKRFGTE-EYVLQNNGVLCPFPGCGAGILIqdsCkQVVCHNCRFEFCRQCLNSYHG 148
+                                                        69999998765.66699***********98544312243699*****************8 PP
+
+                                         5174at6447 118 cdevl..aledvgipysnsed............aki....krcpvchvpierndgcaqmm 159
+                                                          e    +led    y+  e+            a+i    k cp c    er+ gc +m 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i1:2116-2775|- 149 SSECRqqLLEDNTQDYKVDEErelrarwdqeslATIeeisKPCPGCCTKTERDGGCMHMH 208
+                                                        777641135666666655443111111112222444444478****************** PP
+
+                                         5174at6447 160 ckrckhvfcwyc 171
+                                                        c rc+  +cw c
+  5174at6447_4|TRINITY_DN16083_c0_g1_i1:2116-2775|- 209 CSRCQMDWCWLC 220
+                                                        **********99 PP
+
+>> 5174at6447_4|TRINITY_DN16083_c0_g1_i5:1637-2296|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.2  23.1   4.2e-09   1.8e-06      62     171 ..      90     220 .]      27     220 .] 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 26.2 bits;  conditional E-value: 4.2e-09
+                                         5174at6447  62 dferykrlrfqrevdldpnrtfcpevgcetvchv...c.svdcpecglqfcsvckakwhs 117
+                                                        ++erykr+  + e  l+ n ++cp  gc +   +   c +v c +c ++fc  c + +h 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i5:1637-2296|-  90 QYERYKRFGTE-EYVLQNNGVLCPFPGCGAGILIqdsCkQVVCHNCRFEFCRQCLNSYHG 148
+                                                        69999998765.66699***********98544312243699*****************8 PP
+
+                                         5174at6447 118 cdevl..aledvgipysnsed............aki....krcpvchvpierndgcaqmm 159
+                                                          e    +led    y+  e+            a+i    k cp c    er+ gc +m 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i5:1637-2296|- 149 SSECRqqLLEDNTQDYKVDEErelrarwdqeslATIeeisKPCPGCCTKTERDGGCMHMH 208
+                                                        777641135666666655443111111112222444444478****************** PP
+
+                                         5174at6447 160 ckrckhvfcwyc 171
+                                                        c rc+  +cw c
+  5174at6447_4|TRINITY_DN16083_c0_g1_i5:1637-2296|- 209 CSRCQMDWCWLC 220
+                                                        **********99 PP
+
+>> 5174at6447_4|TRINITY_DN16083_c0_g1_i7:1431-2090|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.2  23.1   4.2e-09   1.8e-06      62     171 ..      90     220 .]      27     220 .] 0.69
+
+  Alignments for each domain:
+  == domain 1  score: 26.2 bits;  conditional E-value: 4.2e-09
+                                         5174at6447  62 dferykrlrfqrevdldpnrtfcpevgcetvchv...c.svdcpecglqfcsvckakwhs 117
+                                                        ++erykr+  + e  l+ n ++cp  gc +   +   c +v c +c ++fc  c + +h 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i7:1431-2090|-  90 QYERYKRFGTE-EYVLQNNGVLCPFPGCGAGILIqdsCkQVVCHNCRFEFCRQCLNSYHG 148
+                                                        69999998765.66699***********98544312243699*****************8 PP
+
+                                         5174at6447 118 cdevl..aledvgipysnsed............aki....krcpvchvpierndgcaqmm 159
+                                                          e    +led    y+  e+            a+i    k cp c    er+ gc +m 
+  5174at6447_4|TRINITY_DN16083_c0_g1_i7:1431-2090|- 149 SSECRqqLLEDNTQDYKVDEErelrarwdqeslATIeeisKPCPGCCTKTERDGGCMHMH 208
+                                                        777641135666666655443111111112222444444478****************** PP
+
+                                         5174at6447 160 ckrckhvfcwyc 171
+                                                        c rc+  +cw c
+  5174at6447_4|TRINITY_DN16083_c0_g1_i7:1431-2090|- 209 CSRCQMDWCWLC 220
+                                                        **********99 PP
+
+>> 2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   25.1  26.9     9e-09     4e-06      15     174 ..       2     193 ..       1     198 [. 0.59
+
+  Alignments for each domain:
+  == domain 1  score: 25.1 bits;  conditional E-value: 9e-09
+                                      5174at6447  15 klclsecs.lemyelkdckclycekvkqy.lsveitc.pdackkq.g.ek..lvdferykrlr 70 
+                                                      +c+ e+   ++y l+ c   yc++  q+  + ++t  p +c  +   ek  l d  +    +
+  2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|-   2 VVCFCEIEdGNLYRLEACGHSYCKECVQFqFQADLTSlPVCCSSEdCeEKwvLTDITKIAD-K 63 
+                                                     5566665414677777777777776655523555554133333221212211334443322.1 PP
+
+                                      5174at6447  71 fqrevdl..........dpnr...tfcpevgcetvchvcs....vdcpecglqfcsvckakwh 116
+                                                      + +vdl            n+    +c    c  +  v        cp+c +++c+ c++++h
+  2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|-  64 TNTQVDLlvekatssfvAKNQiayKYCTTPDCPIIYRVSEkenlFTCPQCEIRICTGCHKQYH 126
+                                                     1222222111111111122322125788888988888876222257***************** PP
+
+                                      5174at6447 117 ...scdevla.....ledvgip.ysnsedakikrcpvchvpierndgcaqmmckrckhvfcwy 170
+                                                        sc++  +     ++d  +  + ++    ik+cp c   ie+ dgc ++ ck c   +cw 
+  2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|- 127 dglSCEQAKLagtkqADDKSLElFLQECKLDIKKCPKCSTLIEKIDGCNRVTCKACTTNICWV 189
+                                                     7777988654111114566665244445678******************************** PP
+
+                                      5174at6447 171 clas 174
+                                                     cl+ 
+  2854at6447_3|TRINITY_DN5303_c0_g1_i3:254-856|- 190 CLNH 193
+                                                     *975 PP
+
+>> 2854at6447_3|TRINITY_DN5303_c0_g1_i2:347-949|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   23.1  25.6   3.7e-08   1.6e-05      83     174 ..      89     193 ..       1     198 [. 0.65
+
+  Alignments for each domain:
+  == domain 1  score: 23.1 bits;  conditional E-value: 3.7e-08
+                                      5174at6447  83 fcpevgcetvchvcs....vdcpecglqfcsvckakwh...scdevlaledvgipysn..... 133
+                                                     +c    c  +   +       cp+c  ++c+ c++++h   sc++v ++e      +n     
+  2854at6447_3|TRINITY_DN5303_c0_g1_i2:347-949|-  89 YCTTPDCLIIYRATEkenlFTCPQCESRICTGCRKQFHdglSCEQVKLAETKEADDKNlrlll 151
+                                                     455555554444433111157****************97778**9988775554444311111 PP
+
+                                      5174at6447 134 se.dakikrcpvchvpierndgcaqmmckrckhvfcwyclas 174
+                                                     +e    ik+cp c   ie+  gc +m c  ck  +cw cl  
+  2854at6447_3|TRINITY_DN5303_c0_g1_i2:347-949|- 152 QEcRLDIKKCPNCSTLIEKISGCNRMTCSACKTNICWICLDH 193
+                                                     442457*********************************975 PP
+
+>> 5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|-  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    5.0   0.8     0.013       5.6     142     174 ..       1      30 [.       1      57 [. 0.71
+   2 !   16.5  20.6   3.9e-06    0.0017      55     169 ..      58     193 .]      37     193 .] 0.73
+
+  Alignments for each domain:
+  == domain 1  score: 5.0 bits;  conditional E-value: 0.013
+                                      5174at6447 142 cpvchvpierndgcaqmmckrckhvfcwyclas 174
+                                                     cp+c+  i    g   ++ + c h fc  cl+ 
+  5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|-   1 CPICFDRITSGGG---VILRECLHSFCRECLKG 30 
+                                                     8999877766555...67899*********985 PP
+
+  == domain 2  score: 16.5 bits;  conditional E-value: 3.9e-06
+                                      5174at6447  55 kqgeklvdferykr...lrfqrevdldpnrtfcpevgcetvc....hvcsvdcpecglqfcsv 110
+                                                     ++ + lv  e y+r            + n   c    c   c    hv   +cp c  + c  
+  5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|-  58 REIKALVPVEVYERylqKSLSTAESQEINSFHCKTPDCRGWCiyedHVNFFNCPICKKENCLT 120
+                                                     4455666655555410044444455667888899999999887777999************** PP
+
+                                      5174at6447 111 ckakwhscdevlaledvgipysnsedak.........ik.....rcpvchvpierndgcaqmm 159
+                                                     cka    ++  + ++d+  p +n+  ak         ++      cp c+v ++++dgc  + 
+  5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|- 121 CKAIHEGVNCKMYQDDLQSPANNNAAAKrtkemlydmVNkgdamHCPQCKVILQKKDGCDWIK 183
+                                                     ********************9998776522222222211233337****************** PP
+
+                                      5174at6447 160 ckrckhvfcw 169
+                                                     c  ck  +cw
+  5174at6447_2|TRINITY_DN7044_c0_g1_i1:204-782|- 184 CSICKTEICW 193
+                                                     ********** PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (247 nodes)
+Target sequences:                       7463  (2353425 residues searched)
+Passed MSV filter:                       704  (0.094332); expected 149.3 (0.02)
+Passed bias filter:                      203  (0.0272009); expected 149.3 (0.02)
+Passed Vit filter:                        34  (0.00455581); expected 7.5 (0.001)
+Passed Fwd filter:                        17  (0.0022779); expected 0.1 (1e-05)
+Initial search space (Z):               7463  [actual number of targets]
+Domain search space  (domZ):              17  [number of targets reported over threshold]
+# CPU time: 0.07u 0.00s 00:00:00.07 Elapsed: 00:00:00.07
+# Mc/sec: 7824.81
+//
+[ok]

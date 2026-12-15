@@ -1,0 +1,27 @@
+# Big data: kept locally / on ENA, not in git (GitHub limit is 100 MB per file)
+raw_data/compressed_fastq/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.gene_trans_map
+
+# BUSCO: lineage database and intermediate files (summaries and tables are kept)
+busco_downloads/
+busco_*/run_*/busco_sequences/
+busco_*/run_*/hmmer_output/
+busco_*/run_*/metaeuk_output/
+busco_*/logs/busco.log
+
+# FastQC zips duplicate the html reports
+*_fastqc.zip
+raw_data/*_fastqc.html
+
+# R / OS clutter
+.Rhistory
+.RData
+.Rproj.user/
+desktop.ini
+Thumbs.db

@@ -1,0 +1,111 @@
+salmon 1.10.0
+
+
+     ______  ____   ____  ____   ____  ______  __ __
+    |      ||    \ |    ||    \ |    ||      ||  |  |
+    |      ||  D  ) |  | |  _  | |  | |      ||  |  |
+    |_|  |_||    /  |  | |  |  | |  | |_|  |_||  ~  |
+      |  |  |    \  |  | |  |  | |  |   |  |  |___, |
+      |  |  |  .  \ |  | |  |  | |  |   |  |  |     |
+      |__|  |__|\_||____||__|__||____|  |__|  |____/
+
+    Trinity-v2.15.2
+
+
+
+Left read files: $VAR1 = [
+          '/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_1.fastq.gz'
+        ];
+Right read files: $VAR1 = [
+          '/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_2.fastq.gz'
+        ];
+Trinity version: Trinity-v2.15.2
+** NOTE: Latest version of Trinity is Trinity-v2.16.4, and can be obtained at:
+	https://github.com/trinityrnaseq/trinityrnaseq/releases
+
+Wednesday, November 25, 2026: 16:15:21	CMD: java -Xmx64m -XX:ParallelGCThreads=2  -jar /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/ExitTester.jar 0
+Wednesday, November 25, 2026: 16:15:21	CMD: java -Xmx4g -XX:ParallelGCThreads=2  -jar /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/ExitTester.jar 1
+
+
+----------------------------------------------------------------------------------
+-------------- Trinity Phase 1: Clustering of RNA-Seq Reads  ---------------------
+----------------------------------------------------------------------------------
+
+---------------------------------------------------------------
+------------ In silico Read Normalization ---------------------
+-- (Removing Excess Reads Beyond 200 Coverage --
+---------------------------------------------------------------
+
+# running normalization on reads: $VAR1 = [
+          [
+            '/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_1.fastq.gz'
+          ],
+          [
+            '/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_2.fastq.gz'
+          ]
+        ];
+
+
+--------------------------------------------------------
+-------------------- Chrysalis -------------------------
+-- (Contig Clustering & de Bruijn Graph Construction) --
+--------------------------------------------------------
+
+inchworm_target: /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa
+bowtie_reads_fa: /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa
+chrysalis_reads_fa: /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa
+
+
+#######################################################################
+Inchworm file: /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/inchworm.DS.fa detected.
+Skipping Inchworm Step, Using Previous Inchworm Assembly
+#######################################################################
+
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/filter_iworm_by_min_length_or_cov.pl /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/inchworm.DS.fa 100 10 > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100.ok] exists.
+-- Skipping CMD: /users/k23015735/.conda/envs/trinity_grp16/bin/bowtie2-build --threads 6 -o 3 /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 1>/dev/null, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100.bowtie2-build.ok] exists.
+-- Skipping CMD: bash -c " set -o pipefail;/users/k23015735/.conda/envs/trinity_grp16/bin/bowtie2 --local -k 2 --no-unal --threads 6 -f --score-min G,20,8 -x /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa  | samtools view -@ 6 -F4 -Sb - | samtools sort -m 1610612736 -@ 6 -no /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm.bowtie.nameSorted.bam" , checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm.bowtie.nameSorted.bam.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/scaffold_iworm_contigs.pl /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm.bowtie.nameSorted.bam /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_scaffolds.txt, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_scaffolds.txt.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/Chrysalis/bin/GraphFromFasta -i /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 -r /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa -min_contig_length 200 -min_glue 2 -glue_factor 0.05 -min_iso_ratio 0.05 -t 6 -k 24 -kk 48  -scaffolding /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_scaffolds.txt  > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.ok] exists.
+-- Skipping CMD: /users/k23015735/.conda/envs/trinity_grp16/bin/sort --parallel=6 -T . -S 18G  -k9,9gr /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/annotate_chrysalis_welds_with_iworm_names.pl /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100 /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted.wIwormNames, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted.wIwormNames.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/Chrysalis/bin/BubbleUpClustering -i /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/inchworm.DS.fa.min100  -weld_graph /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/iworm_cluster_welds_graph.txt.sorted -min_contig_length 200 -max_cluster_size 25  > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/GraphFromIwormFasta.out, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/GraphFromIwormFasta.out.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/Chrysalis/bin/CreateIwormFastaBundle -i /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/GraphFromIwormFasta.out -o /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/bundled_iworm_contigs.fasta -min 200, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/bundled_iworm_contigs.fasta.ok] exists.
+-- Skipping CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/Chrysalis/bin/ReadsToTranscripts -i /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa -f /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/bundled_iworm_contigs.fasta -o /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/readsToComponents.out -t 6 -max_mem_reads 50000000  -p 10 , checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/readsToComponents.out.ok] exists.
+-- Skipping CMD: /users/k23015735/.conda/envs/trinity_grp16/bin/sort --parallel=6 -T . -S 18G -k 1,1n -k3,3nr -k2,2 /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/readsToComponents.out > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/readsToComponents.out.sort, checkpoint [/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/chrysalis/readsToComponents.out.sort.ok] exists.
+
+
+--------------------------------------------------------------------------------
+------------ Trinity Phase 2: Assembling Clusters of Reads ---------------------
+------- (involving the Inchworm, Chrysalis, Butterfly trifecta ) ---------------
+--------------------------------------------------------------------------------
+
+Wednesday, November 25, 2026: 16:15:21	CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/trinity-plugins/BIN/ParaFly -c recursive_trinity.cmds -CPU 6 -v -shuffle 
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c0.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c0.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c1.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c1.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c2.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c2.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c3.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c3.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c4.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c4.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c5.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c5.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c6.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c6.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c7.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c7.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+warning, command: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/../../Trinity --single "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c8.trinity.reads.fa" --output "/cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/Fb_0/CBin_0/c8.trinity.reads.fa.out" --CPU 1 --max_memory 1G --run_as_paired --seqType fa --trinity_complete --full_cleanup --min_kmer_cov 2 --min_glue 2 --no_salmon   has successfully completed from a previous run.  Skipping it here.
+Number of Commands: 0
+
+
+All commands completed successfully. :-)
+
+
+
+** Harvesting all assembled transcripts into a single multi-fasta file...
+
+Wednesday, November 25, 2026: 16:15:29	CMD: find /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/read_partitions/ -name '*inity.fasta'  | /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/partitioned_trinity_aggregator.pl --token_prefix TRINITY_DN --output_prefix /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/Trinity.tmp
+* [Wed Nov 25 16:52:12 2026] Running CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/salmon_runner.pl Trinity.tmp.fasta /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa 6
+* [Wed Nov 25 16:55:44 2026] Running CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/filter_transcripts_require_min_cov.pl Trinity.tmp.fasta /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir/both.fa salmon_outdir/quant.sf 2 > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir.Trinity.fasta
+Wednesday, November 25, 2026: 16:55:53	CMD: /cephfs/volumes/hpc_home/k23015735/c485bd24-af71-4727-8d6e-c7c8eb4928c0/.conda/envs/trinity_grp16/bin/util/support_scripts/get_Trinity_gene_to_trans_map.pl /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir.Trinity.fasta > /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir.Trinity.fasta.gene_trans_map
+
+
+#############################################################################
+Finished.  Final Trinity assemblies are written to /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/trinity_out_dir.Trinity.fasta
+#############################################################################
+
+

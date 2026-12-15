@@ -1,0 +1,88 @@
+---
+title: "cloud_computing_g16"
+output: html_document
+date: "2026-11-10"
+---
+
+
+
+working directory - /scratch/grp/msc_appbio/cloud_computing_group_project_16
+
+
+```{bash}
+module load fastqc/0.12.1
+cd /scratch/grp/msc_appbio/cloud_computing_group_project_16
+fastqc raw_data/compressed_fastq/ERR*/*fastq.gz -o qc_reports/
+
+```
+if you want to check the results of fastqc, use that:
+
+```{}
+rsync -avP <your K-number>@hpc.create.kcl.ac.uk:/scratch/grp/msc_appbio/cloud_computing_group_project_16/qc_reports /path/to/your/local/directory/ # slash in the end of destination is recomended
+```
+
+this works for me:
+```{}
+rsync -avP k23015735@hpc.create.kcl.ac.uk:/scratch/grp/msc_appbio/cloud_computing_group_project_16/qc_reports /home/hiro/Desktop/Cloud_Computing/
+
+You click the .html file to view results in browser
+```
+
+
+
+```{r}
+# install.packages("fastqcr")
+library(fastqcr)
+#dir("qc_reports/")
+qc.dir <- "qc_reports/"
+qc <- qc_aggregate("qc_reports/")
+qc
+qc_fails(qc, "module")
+View(qc_fails(qc, "sample"))
+qc_report(qc.dir, result.file = "multi-qc-report" )
+qc.file <- system.file("fastqc_results", "S1_fastqc.zip", package = "fastqcr")
+qc_report(qc.file, result.file = "one-sample-report",
+          interpret = TRUE)
+```
+
+
+
+
+
+I could not find the "trinity" module availible, thus I make the conda venv with that module
+Found documentation here - https://github.com/trinityrnaseq/trinityrnaseq/wiki
+
+
+```{bash}
+#module load miniforge3
+#eval "$(conda shell.bash hook)"
+#conda activate trinity_grp16
+# This should be run with sbatch probably . script should be done for that.
+# Trinity --seqType fq --left reads_1.fq --right reads_2.fq --CPU 6 --max_memory 20G 
+echo '#!/bin/bash
+#SBATCH --job-name=trinity_grp16
+#SBATCH --partition=msc_appbio
+#SBATCH --cpus-per-task=6
+#SBATCH --mem=20G
+#SBATCH --time=2-00:00:00
+#SBATCH --output=%x_%j.out
+#SBATCH --error=%x_%j.err
+
+module load miniforge3
+eval "$(conda shell.bash hook)"
+conda activate trinity_grp16
+Trinity --seqType fq --left /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_1.fastq.gz --right /cephfs/volumes/hpc_data_grp/msc_appbio/70e465a3-ea70-4bd6-b919-9da7af124271/cloud_computing_group_project_16/raw_data/compressed_fastq/ERR4859139/ERR4859139_2.fastq.gz --CPU 6 --max_memory 18G --min_kmer_cov 2 --min_glue 2
+
+'> trinity_script.sh
+
+ # sbatch -p msc_appbio trinity_script.sh
+
+
+```
+
+
+
+
+
+
+

@@ -1,0 +1,2 @@
+a088ecde35af8a39103eedd8f768ab65efc56747a33ae9c8e4f2aa84b5a72026  trinity_final.Trinity.fasta
+874bc975ad89560fc6429e6e39bebeb5444e4e26b0767c08986358554a5835a5  trinity_final.Trinity.fasta.gene_trans_map

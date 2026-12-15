@@ -1,0 +1,13 @@
+/var/lib/slurm/slurmd/job39152826/slurm_script: line 15: PROJ: command not found
+/users/k23015735/.conda/envs/busco_grp16/bin/busco:25: SyntaxWarning: invalid escape sequence '\w'
+  "cannot import name '(?P<module_name>[\w]+)", err.msg
+/users/k23015735/.conda/envs/busco_grp16/bin/busco:25: SyntaxWarning: invalid escape sequence '\w'
+  "cannot import name '(?P<module_name>[\w]+)", err.msg
+usage: busco -i [SEQUENCE_FILE] -l [LINEAGE] -o [OUTPUT_NAME] -m [MODE] [OTHER OPTIONS]
+busco: error: argument --out_path: expected one argument
+/users/k23015735/.conda/envs/busco_grp16/bin/busco:25: SyntaxWarning: invalid escape sequence '\w'
+  "cannot import name '(?P<module_name>[\w]+)", err.msg
+usage: busco -i [SEQUENCE_FILE] -l [LINEAGE] -o [OUTPUT_NAME] -m [MODE] [OTHER OPTIONS]
+busco: error: argument --out_path: expected one argument
+grep: /busco_ours/short_summary*.txt: No such file or directory
+grep: /busco_ref/short_summary*.txt: No such file or directory

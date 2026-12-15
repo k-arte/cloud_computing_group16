@@ -1,0 +1,50 @@
+{
+    "salmon_version": "1.10.3",
+    "samp_type": "none",
+    "opt_type": "vb",
+    "quant_errors": [],
+    "num_libraries": 1,
+    "library_types": [
+        "U"
+    ],
+    "frag_dist_length": 1001,
+    "frag_length_mean": 250.0000097391447,
+    "frag_length_sd": 25.001769513739427,
+    "seq_bias_correct": false,
+    "gc_bias_correct": false,
+    "num_bias_bins": 4096,
+    "mapping_type": "mapping",
+    "keep_duplicates": false,
+    "num_valid_targets": 2153785,
+    "num_decoy_targets": 0,
+    "num_eq_classes": 7413626,
+    "serialized_eq_classes": false,
+    "eq_class_properties": [
+        "range_factorized",
+        "gzipped"
+    ],
+    "length_classes": [
+        242,
+        301,
+        424,
+        769,
+        32102
+    ],
+    "index_seq_hash": "45ac67b9537f344abc0aaed05b2a2610ad5618946a861f845164e894b43d36af",
+    "index_name_hash": "874ecc696fdbc47795b1406f986a7b9837538e04194bf16b788daccc71b1ea3e",
+    "index_seq_hash512": "4e29d6564407b1d0f288c56f11e26c6534848f4da8faca5c0c77f4f0396f4f0d49c8be4bf9ebaeaca9200b75a6b92d9f05aaf7b4c0cf875d41906bfb50083c2e",
+    "index_name_hash512": "bc8e72b919490b8e1482ac4bab19842c0601a8377b1cc77a7c8527312da902e42485960d6284a0ad37dc87d5229fa31d3d42f3eac7008156ec8c17d098be1e1f",
+    "index_decoy_seq_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "index_decoy_name_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "num_bootstraps": 0,
+    "num_processed": 207180960,
+    "num_mapped": 184605382,
+    "num_decoy_fragments": 0,
+    "num_dovetail_fragments": 0,
+    "num_fragments_filtered_vm": 13765605,
+    "num_alignments_below_threshold_for_mapped_fragments_vm": 821681235,
+    "percent_mapped": 89.10344946755726,
+    "call": "quant",
+    "start_time": "Tue Dec 15 05:58:49 2026",
+    "end_time": "Tue Dec 15 06:30:33 2026"
+}
