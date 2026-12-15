@@ -1,6 +1,0 @@
-
-EnvironmentNameNotFound: Could not find conda environment: trinity_grp16
-You can list all discoverable environments with `conda info --envs`.
-
-
-/var/lib/slurm/slurmd/job39153374/slurm_script: line 19: bowtie2-build: command not found
